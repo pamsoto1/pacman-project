@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://ckqi2hkptq67l"]
+
+[ext_resource type="Script" uid="uid://dy8vvd0ht1ctf" path="res://main.gd" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://njchq0f4lbg3" path="res://player.gd" id="1_ig7tw"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_pnjbt"]
+radius = 15.0
+
+[node name="main" type="Node2D" unique_id=877070335]
+script = ExtResource("1_0xm2m")
+
+[node name="player" type="CharacterBody2D" parent="." unique_id=188601553]
+position = Vector2(300, 400)
+up_direction = Vector2(0, 1)
+script = ExtResource("1_ig7tw")
+
+[node name="Sprite2D" type="Sprite2D" parent="player" unique_id=1546513651]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="player" unique_id=1943831636]
+shape = SubResource("CircleShape2D_pnjbt")
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=1923774719]
+offset_right = 40.0
+offset_bottom = 23.0
+offset_transform_enabled = true
+offset_transform_position = Vector2(20, 20)
+text = "Score: 0"

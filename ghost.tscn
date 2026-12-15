@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bwihjs18311tp"]
+
+[ext_resource type="Script" uid="uid://cf6f4yr0n0t3c" path="res://ghost.gd" id="1_v5pp4"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_pnjbt"]
+radius = 14.0
+
+[node name="Ghost" type="CharacterBody2D" unique_id=1756168495]
+script = ExtResource("1_v5pp4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=575600203]
+shape = SubResource("CircleShape2D_pnjbt")
